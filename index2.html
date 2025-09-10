@@ -1,0 +1,127 @@
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Journey - Ashrakt Ahmed</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Poppins', sans-serif;
+      background: #0b0b10;
+      color: #fff;
+    }
+
+    h1 {
+      text-align: center;
+      padding: 40px 20px;
+      font-size: 2.5em;
+      color: #e75480;
+    }
+
+    .timeline {
+      position: relative;
+      max-width: 1000px;
+      margin: auto;
+      padding: 20px 0;
+    }
+
+    .timeline::after {
+      content: '';
+      position: absolute;
+      width: 6px;
+      background: linear-gradient(#e75480, #9b5de5);
+      top: 0;
+      bottom: 0;
+      left: 50%;
+      margin-left: -3px;
+      border-radius: 10px;
+    }
+
+    .container {
+      padding: 20px 40px;
+      position: relative;
+      width: 50%;
+    }
+
+    .left {
+      left: 0;
+    }
+
+    .right {
+      left: 50%;
+    }
+
+    .content {
+      background: rgba(255,255,255,0.05);
+      padding: 20px;
+      border-radius: 15px;
+      box-shadow: 0 8px 20px rgba(231,84,128,0.2);
+      position: relative;
+      animation: fadeIn 1s ease;
+    }
+
+    .container::after {
+      content: '';
+      position: absolute;
+      width: 20px;
+      height: 20px;
+      right: -10px;
+      background: #e75480;
+      border: 3px solid #fff;
+      top: 20px;
+      border-radius: 50%;
+      z-index: 1;
+    }
+
+    .right::after {
+      left: -10px;
+    }
+
+    @keyframes fadeIn {
+      from {opacity: 0; transform: translateY(30px);}
+      to {opacity: 1; transform: translateY(0);}
+    }
+
+    @media screen and (max-width: 768px) {
+      .timeline::after { left: 30px; }
+      .container { width: 100%; padding-left: 70px; padding-right: 25px; }
+      .container::after { left: 15px; }
+      .right { left: 0; }
+    }
+  </style>
+</head>
+<body>
+  <h1>My Journey</h1>
+
+  <div class="timeline">
+    <div class="container left">
+      <div class="content">
+        <h2>2021</h2>
+        <p>Started my Early Childhood Education journey at Mansoura University.</p>
+      </div>
+    </div>
+
+    <div class="container right">
+      <div class="content">
+        <h2>2022</h2>
+        <p>Discovered my passion for creative design and building interactive web projects.</p>
+      </div>
+    </div>
+
+    <div class="container left">
+      <div class="content">
+        <h2>2023</h2>
+        <p>Joined online workshops on pedagogy, creativity, and web design.</p>
+      </div>
+    </div>
+
+    <div class="container right">
+      <div class="content">
+        <h2>2024</h2>
+        <p>Built my first portfolio and started combining education with web design.</p>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
